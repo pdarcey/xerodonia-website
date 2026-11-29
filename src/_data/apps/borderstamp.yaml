@@ -53,7 +53,7 @@ privacy:
     - Feedback, only when you choose to send it
 
 privacyPolicy:
-  updated: 2026-11-02
+  updated: 2026-11-29
   contactEmail: privacy@borderstamp.com   # matches the app's Settings › Privacy Policy; defaults to site.email
   storedIn: on your device and, if you use it, in your private iCloud   # optional; defaults to "on your device"
   permissions:
@@ -65,7 +65,7 @@ privacyPolicy:
       use: To tell you when you’ve earned a new stamp.
   sharing:               # everything that leaves the device; keep in step with the app's PrivacyView and PrivacyInfo.xcprivacy
     - recipient: Xerodonia, via our private issue tracker (hosted on GitHub)
-      data: "Only when you send feedback from Settings: the title and description you write, plus the app version, system version and device model. Never your location or your stamps."
+      data: "Only when you send feedback from Settings: the title and description you write, plus the app version, the version of its region data, system version and device model. Never your location or your stamps."
       purpose: To read and act on your feedback. Only we can see it.
       policy: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement
   sections:
