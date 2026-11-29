@@ -6,6 +6,8 @@ All notable changes to this project, newest first. Generated from the git histor
 
 ### Features
 
+- Lead the home page with apps built with AI coding agents ([`e4d45ae`](https://github.com/pdarcey/xerodonia-website/commit/e4d45aecbf28d025b27a371b0f0fcf007c05d0cd))
+- Rewrite the consulting page for development teams ([`9769292`](https://github.com/pdarcey/xerodonia-website/commit/976929211f6d98ea6620d071fdd5c1a906783450))
 - Put Borderstamp on TestFlight, make it the featured app, and reorder the apps ([`f922e3a`](https://github.com/pdarcey/xerodonia-website/commit/f922e3ab29013ff257d9ffb019f8960e9de9e806))
 - Add Secret Santa's page, privacy policy and support page ([`27a8c22`](https://github.com/pdarcey/xerodonia-website/commit/27a8c22a41873d1085afae06eb1c1e3c067b2553))
 - Publish "Agents Aren't Human", the MCP server post ([`d7c5716`](https://github.com/pdarcey/xerodonia-website/commit/d7c5716600a53fe4ac9ade229d50cbe8c247d2df))
@@ -14,6 +16,7 @@ All notable changes to this project, newest first. Generated from the git histor
 
 ### Documentation
 
+- Borderstamp privacy policy: feedback includes the region data version ([`7232618`](https://github.com/pdarcey/xerodonia-website/commit/72326183179537ded615f716bd9c018f1ad0abfc))
 - End of session 13 Nov 2026: Borderstamp live on TestFlight ([`a557a7f`](https://github.com/pdarcey/xerodonia-website/commit/a557a7f7c50780b804ee165d0db3f152f06c7102))
 - End of session 13 Nov 2026: Borderstamp on TestFlight, waiting for Secret Santa ([`aca1edb`](https://github.com/pdarcey/xerodonia-website/commit/aca1edb11cef78776fee3324332e7b15d58d5eb8))
 - End of session: Status, Journal and a new changelog for 12 Nov 2026 ([`7b87519`](https://github.com/pdarcey/xerodonia-website/commit/7b875197d82c0f7933e075fd1e67041fa2b710a2))
@@ -24,12 +27,17 @@ All notable changes to this project, newest first. Generated from the git histor
 
 ### Maintenance
 
+- Lighthouse-check the AI setup post, and end-of-session docs (14 Nov 2026) ([`faf1b2b`](https://github.com/pdarcey/xerodonia-website/commit/faf1b2b98804044ff6b6cfed00e39aa1fca7c39e))
 - Use typographic quotes throughout, and fail the build on straight ones ([`f04db2c`](https://github.com/pdarcey/xerodonia-website/commit/f04db2c007bf5de6c7ab99a4f1ca43c9cb9c2185))
 - Asides and blockquotes in blog posts ([`db5d648`](https://github.com/pdarcey/xerodonia-website/commit/db5d648dae40785858a1d86180f4236131773ad9))
 - Depth version of the Xerodonia mark ([`111228e`](https://github.com/pdarcey/xerodonia-website/commit/111228ef54ee32a3f1fe0dcb7e325845e7f0f22e))
 
 ### Other Changes
 
+- Marketing images: rebuild ([`199296b`](https://github.com/pdarcey/xerodonia-website/commit/199296babdeb6a5e765b5b68fae70de97e0969c7))
+- Marketing images: rebuild ([`692179e`](https://github.com/pdarcey/xerodonia-website/commit/692179eef35dc00ceed31ec4db1c501d03b6f7ec))
+- Marketing images: rebuild ([`3425e82`](https://github.com/pdarcey/xerodonia-website/commit/3425e824153a58f286526cbb405f50f0ea30fb10))
+- Marketing images: rebuild ([`e90c6c4`](https://github.com/pdarcey/xerodonia-website/commit/e90c6c43c8839d9baaaba7ca9a41bfdb841137fa))
 - Marketing images: rebuild ([`df8177a`](https://github.com/pdarcey/xerodonia-website/commit/df8177aba01a02cdbd569991d44995f6d2b0fe17))
 - Marketing images: rebuild ([`1c361c0`](https://github.com/pdarcey/xerodonia-website/commit/1c361c05e5b7223a0f1cb7f55b1275f6895cad7b))
 - Marketing images: add or update upcoming-birthdays ([`dbfdd7a`](https://github.com/pdarcey/xerodonia-website/commit/dbfdd7a637a171594fc8f897fad5b9eb26105dbb))

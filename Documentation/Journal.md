@@ -308,6 +308,14 @@ The slip was a familiar one: Lighthouse checks only the pages listed in `lightho
 the post wasn't on it, so it went live unscored. Added afterwards, it scored 100 on all four. That's
 the second post in a week to miss it, so Marketing #882 is to make the check catch it.
 
+### 2026-11-29: One more line in the small print
+
+Borderstamp's feedback reports now carry the version of its region data, so a report about a wrong border can be
+matched with the map it was seen on. It isn't personal data, but the privacy policy promises a complete list of what
+leaves the phone, so the list grew: `privacyPolicy.sharing` in `borderstamp.yaml` now says "the app version, the
+version of its region data, system version and device model", and the policy's date moved to 29 Nov. The app's own
+summary (`PrivacyView`) changed in the same breath: the two must always say the same thing.
+
 ## Engineer's Wisdom
 
 - **Choose the boring option on purpose.** A static site has no server to patch and no database to back up, and it can't be hacked through the front end. Boring is a feature.
