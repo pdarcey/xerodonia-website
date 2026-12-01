@@ -58,7 +58,7 @@ And here’s the bonus: **the notes your agents read are notes your people can r
 
 ## What’s next?
 
-Start small. Next time someone on your team corrects an AI agent about something that isn’t specific to one project, have them write it down somewhere shared, and tell every agent to look there first. ([Our eight small habits](/blog/small-ai-habits-that-pay-off-for-your-team/) work the same way.)
+Start small. Next time someone on your team corrects an AI agent about something that isn’t specific to one project, have them write it down somewhere shared, and tell every agent to look there first. ([Our eight small habits](/blog/small-ai-habits-that-pay-off-for-your-team/) work the same way, and if you haven’t started with AI yet, [Before You Go All-In](/blog/where-to-start-with-ai-without-betting-the-business/) has four small experiments to try first.)
 
 It’s a lot cheaper to avoid a problem than to fix it later. And it’s a lot *lot* cheaper to avoid a problem than to fix it *multiple* times!
 

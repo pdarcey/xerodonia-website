@@ -7,13 +7,13 @@ category: AI agents
 
 If you’ve been watching the AI space, you’ve probably noticed that AI coding agents have moved from interesting experiment to practical business tool faster than almost any technology before them.
 
-Tools like Claude Code, GitHub Copilot, Codex, and Gemini are now genuinely useful for development teams — but there’s a big gap between “technically capable” and “delivering real value in your business.” Most teams that struggle with AI agents aren’t struggling because the technology doesn’t work. They’re struggling because of how it was set up.
+Tools like Claude Code, GitHub Copilot, Codex, and Gemini are now genuinely useful for development teams — but there’s a big gap between “technically capable” and “delivering real value in your business.” Teams that struggle with AI agents often aren’t struggling because the technology doesn’t work. They’re struggling because of how it was set up.
 
-Here’s what we’ve learned from helping businesses implement these tools correctly.
+Here’s what we’ve learned using these tools every day to build our own apps.
 
 ## Start with the problem, not the tool
 
-The most common mistake is starting with the agent and working backwards to find a use case. “We should try Copilot” is a much weaker starting point than “We’re spending 40% of developer time on boilerplate code — let’s see if an AI agent can handle that.”
+A common mistake is starting with the agent and working backwards to find a use case. “We should try Copilot” is a much weaker starting point than “Our developers spend too long on boilerplate code. Let’s see if an AI agent can handle that.”
 
 Before you choose a tool, spend time mapping your team’s actual workflow:
 
@@ -52,7 +52,7 @@ The most important configuration decisions are:
 
 ## Train your team properly
 
-This is the most underestimated part of any AI agent implementation, and the most common reason for low adoption.
+This is an often underestimated part of any AI agent implementation, and a common reason for low adoption.
 
 Developers need to understand not just how to use the tool, but how to work effectively alongside it. That means understanding:
 
@@ -73,7 +73,7 @@ Track your baseline metrics for 4–6 weeks after implementation and compare. If
 
 ## What to do if it’s not working
 
-If you’ve implemented an AI coding agent and aren’t seeing the results you expected, the problem is almost always one of:
+If you’ve implemented an AI coding agent and aren’t seeing the results you expected, the problem is usually one of:
 
 1. **Wrong tool for your use case** — the agent you chose isn’t well-suited to the specific problems you’re trying to solve
 2. **Misconfiguration** — context is poor, scope is too broad, or IDE settings are creating friction
@@ -84,4 +84,10 @@ The good news is that all of these are fixable. If you’ve been through a faile
 
 ---
 
-*Xerodonia specialises in implementing AI coding agents for Australian businesses, from initial setup through to ongoing optimisation. If you’re considering getting started — or want to rescue a previous implementation — [book a free AI Opportunity Audit](/consulting/) and we’ll give you an honest assessment of your situation.*
+## What’s next?
+
+For where we’d start now, see [Dipping Your Toe In](/blog/a-low-risk-way-to-start-using-ai-on-your-code/) (for developers) and [Before You Go All-In](/blog/where-to-start-with-ai-without-betting-the-business/) (for business leaders).
+
+*We build our own apps with AI coding agents every day, and we help teams set them up the same way. If you’re considering getting started, or want to rescue a previous setup, [book a free AI Opportunity Audit](/consulting/) and we’ll give you an honest assessment of your situation.*
+
+*Updated 1 Dec 2026: reworded to describe our own experience, and linked to our newer posts on getting started.*

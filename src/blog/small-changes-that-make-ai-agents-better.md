@@ -35,6 +35,14 @@ When a plan hinges on something you haven’t seen work with your own eyes, ask 
 
 ## While it works
 
+<aside aria-label="If you’re a team">
+
+**If you’re a team**
+
+We’re a single developer, and teams will be different in places. Writing things down (3) and sharing lessons (4) change the most: shared instructions need someone who owns them, or they drift. A batch report (7) needs someone whose job it is to read it. And the stop after each stage (1) starts to look a lot like code review, which your team probably already does.
+
+</aside>
+
 ### 3. Correct it once, then write it down
 
 Most people correct their agent, then correct it again next week, and the week after. Agents don’t remember yesterday unless something tells them.
@@ -85,17 +93,9 @@ When a chore isn’t worth your time, it might be worth a tool you’d never hav
 
 None of these means buying anything. What most of them cost is your attention: reading plans, checking stages, looking at diffs, reading reports. That’s the point. The agent does the typing, and you stay the one who decides.
 
-<aside aria-label="If you’re a team">
-
-**If you’re a team**
-
-We’re a single developer, and teams will be different in places. Writing things down (3) and sharing lessons (4) change the most: shared instructions need someone who owns them, or they drift. A batch report (7) needs someone whose job it is to read it. And the stop after each stage (1) starts to look a lot like code review, which your team probably already does.
-
-</aside>
-
 ## What’s next?
 
-Pick one. If you only pick one, make it the first: next time you give your agent a job, ask for a plan before it writes a line of code, and ask it to stop after each stage.
+Pick one. If you only pick one, make it the first: next time you give your agent a job, ask for a plan before it writes a line of code, and ask it to stop after each stage. If you haven’t started with an agent yet, [Dipping Your Toe In](/blog/a-low-risk-way-to-start-using-ai-on-your-code/) has four low-risk first jobs to try.
 
 If you’d like a second opinion on where agents could help your business, [book a free AI Opportunity Audit](/consulting/). It’s 15 minutes, with no obligation and no jargon.
 
