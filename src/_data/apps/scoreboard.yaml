@@ -19,7 +19,7 @@ appCategory: Sports
 languages: [English]
 
 featuresHeading: Your teams, your scores
-featuresIntro: Built for Australian sport, because no other app put it all in one place.
+featuresIntro: Built for Australian sport, because we couldn’t find an app that put it all in one place.
 features:
   - title: All your sports together
     text: AFL, NRL, NBL, cricket, football, rugby and more, in one app, including internationals where Australian teams play.

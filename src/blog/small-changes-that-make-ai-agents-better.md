@@ -87,7 +87,7 @@ But automation only moves the work, it doesn’t remove it. Before we rebuilt th
 
 Every project has small, boring data jobs that never quite get done. We had a long log from a wi-fi monitor, and wanted a summary of it. Writing that script ourselves wasn’t worth the time. Having the agent write it took minutes, and it turned up things we’d never have spotted by eye.
 
-When a chore isn’t worth your time, it might be worth a tool you’d never have bothered to write. Use it, then throw it away.
+When a chore isn’t worth your time, it might be worth a tool you’d never have bothered to write. Use it, then throw it away. (And it isn’t only code: [here’s what else an agent can take off your plate](/blog/using-ai-for-everything-except-the-code/).)
 
 ## What these cost
 

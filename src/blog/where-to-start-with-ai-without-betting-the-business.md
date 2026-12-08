@@ -41,7 +41,7 @@ Pick one experiment, one person and one week. Make it something you can explain 
 
 If it doesn’t work, you’ve lost a week and a small subscription. If it does, you’ll know exactly where, and you’ll have the evidence before you spend anything bigger.
 
-For what comes after the first experiment, [Big Bangs for Small Bucks](/blog/small-ai-habits-that-pay-off-for-your-team/) has eight habits that help make AI really pay off. If you’d like a second opinion on where AI could help your business, [book a free AI Opportunity Audit](/consulting/). It’s 15 minutes, with no obligation and no jargon.
+For what comes after the first experiment, [Big Bangs for Small Bucks](/blog/small-ai-habits-that-pay-off-for-your-team/) has eight habits that help make AI really pay off, and [Nobody’s Job](/blog/ai-for-the-work-nobody-on-your-team-was-hired-to-do/) has the jobs beyond the code. If you’d like a second opinion on where AI could help your business, [book a free AI Opportunity Audit](/consulting/). It’s 15 minutes, with no obligation and no jargon.
 
 You don’t have to go all-in to find out. **Start small, start where you can check the answer, and let the results tell you how far to go.**
 

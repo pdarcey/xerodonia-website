@@ -88,7 +88,7 @@ And, when you’re onboarding new people: **the notes your agents read are notes
 
 ## I’m ready for what’s next[^7]
 
-You don’t need 500 notes to start. Next time you catch yourself correcting your agent about something that isn’t specific to this project, put the correction in one *shared* place, outside the project. Then tell every agent to look there before it starts. ([Our tips post](/blog/small-changes-that-make-ai-agents-better/) has more habits like this, and here’s [what happened when we gave an app its own MCP server](/blog/adding-an-mcp-server-to-your-app/).)
+You don’t need 500 notes to start. Next time you catch yourself correcting your agent about something that isn’t specific to this project, put the correction in one *shared* place, outside the project. Then tell every agent to look there before it starts. ([Our tips post](/blog/small-changes-that-make-ai-agents-better/) has more habits like this, here’s [what happened when we gave an app its own MCP server](/blog/adding-an-mcp-server-to-your-app/), and here’s [what else our agents do, besides code](/blog/using-ai-for-everything-except-the-code/).)
 
 **It’s a lot easier to avoid a problem than to fix it later**. And it’s a lot *lot* easier to avoid a problem than to fix it *multiple* times!
 

@@ -57,7 +57,7 @@ One thing to budget for, though. At pay-as-you-go rates, 30 days of our heavy us
 
 ## What’s next?
 
-Start with the first habit. Next time someone on your team gives an AI agent a job, have them ask for a plan first, and stop to check after each stage. If your team hasn’t started with AI yet, [Before You Go All-In](/blog/where-to-start-with-ai-without-betting-the-business/) has four small experiments to begin with.
+Start with the first habit. Next time someone on your team gives an AI agent a job, have them ask for a plan first, and stop to check after each stage. If your team hasn’t started with AI yet, [Before You Go All-In](/blog/where-to-start-with-ai-without-betting-the-business/) has four small experiments to begin with. And for the work nobody on your team was hired to do, see [Nobody’s Job](/blog/ai-for-the-work-nobody-on-your-team-was-hired-to-do/).
 
 If you’d like a second opinion on where AI could help your business, [book a free AI Opportunity Audit](/consulting/). It’s 15 minutes, with no obligation and no jargon.
 

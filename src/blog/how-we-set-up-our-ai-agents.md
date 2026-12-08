@@ -132,7 +132,7 @@ Xerodonia is one developer, so the same setup has to cover selling the apps as w
 - **A skill that does the work.** `marketing-guru` turns all that into an adviser that critiques, plans and writes. Its first job was a pre-launch assessment of one of our apps, Borderstamp: who the competitors are, what only Borderstamp does, and the one thing to do today.
 - **The company itself.** `xerodonia/` holds the brand: the palette every design starts from, the logo, the website and the consulting offer. A design standard asks for at least five alternatives whenever we ask for a design.
 
-Marketing images come out of their own repo. One pipeline captures screenshots from each app, lets us edit the wording and layouts, and publishes the same images to App Store Connect, our website and a press kit.
+Marketing images come out of their own repo. One pipeline captures screenshots from each app, lets us edit the wording and layouts, and publishes the same images to App Store Connect, our website and a press kit. ([Here’s what else our agents do outside the code](/blog/using-ai-for-everything-except-the-code/).)
 
 ## The documents every project carries
 

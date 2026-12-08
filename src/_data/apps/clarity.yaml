@@ -59,4 +59,4 @@ sections:
   - heading: Why we built it
     text:
       - "We build our apps with AI coding agents. We wanted an issue tracker the agents could use as easily as we do: one that lives on the Mac, works offline, and has no per-seat SaaS pricing."
-      - Clarity is the result. Every project on this site is tracked in it, including this website. It isn’t for sale, but it shows the kind of tooling we build, for ourselves and for our consulting clients.
+      - Clarity is the result. Every project on this site is tracked in it, including this website. It isn’t for sale, but it shows the kind of tooling we build for ourselves, and can build for you.

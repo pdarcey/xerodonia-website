@@ -79,7 +79,7 @@ One more thing that’s worth saying out loud: **the more experienced you are, t
 
 Pick a file you know well, and ask an agent to explain it. If the explanation is right, ask it to comment the file, and check every line it adds.
 
-When you’re ready for more, [Scars, and How to Avoid Them](/blog/small-changes-that-make-ai-agents-better/) has eight habits we learnt the hard way. If you’d like a second opinion on where agents could help your business, [book a free AI Opportunity Audit](/consulting/). It’s 15 minutes, with no obligation and no jargon.
+When you’re ready for more, [Scars, and How to Avoid Them](/blog/small-changes-that-make-ai-agents-better/) has eight habits we learnt the hard way, and [Outside Your Wheelhouse](/blog/using-ai-for-everything-except-the-code/) has the jobs beyond the code. If you’d like a second opinion on where agents could help your business, [book a free AI Opportunity Audit](/consulting/). It’s 15 minutes, with no obligation and no jargon.
 
 You don’t learn to swim by diving into the deep end. **Start where you can touch the bottom: jobs where you know the answer, and nothing changes until you say so.**
 
